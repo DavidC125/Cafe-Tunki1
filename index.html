@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4A2C1A">
+  <title>Café Tunki | Café de especialidad de Chanchamayo en Lima</title>
+  <meta name="description" content="Café de especialidad peruano tostado en Lima. Compra granos y molido de Chanchamayo, Villa Rica y Pichanaki, o suscríbete.">
+  <meta name="keywords" content="café de especialidad, café peruano, Chanchamayo, tostaduría Lima">
+  <meta property="og:title" content="Café Tunki | Café de especialidad de Chanchamayo en Lima">
+  <meta property="og:description" content="Café de especialidad peruano tostado en Lima. Compra granos y molido de Chanchamayo, Villa Rica y Pichanaki, o suscríbete.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="calculator.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <div class="announcement-bar py-1">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span><span class="accent-dot me-2" aria-hidden="true"></span>Café de especialidad · Chanchamayo, Villa Rica y Pichanaki</span>
+      <span class="d-none d-md-inline">Tienda y tostaduría en Miraflores, Lima</span>
+    </div>
+  </div>
+
+  <header class="sticky-top site-navbar">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container">
+        <a class="brand-mark" href="index.html">
+          <img src="assets/logo.svg" alt="" width="40" height="40">
+          <span class="d-flex flex-column">
+            <strong>Café Tunki</strong>
+            <small>Tostaduría · Miraflores</small>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Cafés</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonios.html">Testimonios</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-sm btn-tunki px-3" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero -->
+    <section class="container py-4 py-lg-5">
+      <div class="hero-tunki p-4 p-md-5">
+        <div class="hero-orb hero-orb-soft" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-gold" aria-hidden="true"></div>
+        <div class="row align-items-center g-4 position-relative" style="z-index: 1;">
+          <div class="col-lg-7">
+            <span class="hero-slogan-pill mb-3">Del cafetal a tu taza</span>
+            <h1 class="display-4 fw-semibold mb-3">Café peruano de especialidad, tostado en Lima</h1>
+            <p class="lead mb-4 header-subtext">Cafés de origen de Chanchamayo, Villa Rica y Pichanaki para tu casa, oficina o cafetería.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-tunki-light btn-lg px-4" href="catalogo.html">Ver cafés</a>
+              <a class="btn btn-outline-light btn-lg px-4" href="#calculadora">Calcular mi consumo</a>
+            </div>
+          </div>
+          <div class="col-lg-5 text-center">
+            <img class="hero-pack-img img-fluid" src="assets/cafe-tunki-pack.png" alt="Empaque de Café Tunki de origen Chanchamayo, Junín, junto a granos recién tostados">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="container py-4 py-lg-5" aria-labelledby="tit-categorias">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+        <div>
+          <h2 id="tit-categorias" class="h2 mb-1">Nuestras categorías</h2>
+          <p class="text-muted-tunki mb-0">Explora por tipo de café, accesorios de extracción o planes mensuales.</p>
+        </div>
+        <a class="link-tunki" href="catalogo.html">Ver los 12 productos</a>
+      </div>
+      <div class="row g-3 g-md-4">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a class="category-card d-block text-decoration-none text-reset h-100" href="catalogo.html?categoria=Caf%C3%A9s%20de%20origen">
+            <div class="category-banner" aria-hidden="true"></div>
+            <div class="p-3">
+              <h3 class="h5 mb-1">Cafés de origen</h3>
+              <p class="small text-muted-tunki mb-0">3 ítems · Chanchamayo, Villa Rica, Pichanaki</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a class="category-card d-block text-decoration-none text-reset h-100" href="catalogo.html?categoria=Blends%20de%20la%20casa">
+            <div class="category-banner" aria-hidden="true"></div>
+            <div class="p-3">
+              <h3 class="h5 mb-1">Blends de la casa</h3>
+              <p class="small text-muted-tunki mb-0">3 ítems · Desayuno, Espresso y Descafeinado</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a class="category-card d-block text-decoration-none text-reset h-100" href="catalogo.html?categoria=Accesorios">
+            <div class="category-banner" aria-hidden="true"></div>
+            <div class="p-3">
+              <h3 class="h5 mb-1">Accesorios</h3>
+              <p class="small text-muted-tunki mb-0">3 ítems · Prensa, molinillo y filtros V60</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <a class="category-card d-block text-decoration-none text-reset h-100" href="catalogo.html?categoria=Suscripciones">
+            <div class="category-banner" aria-hidden="true"></div>
+            <div class="p-3">
+              <h3 class="h5 mb-1">Suscripciones</h3>
+              <p class="small text-muted-tunki mb-0">3 planes · Mensual, quincenal y oficina</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cafés destacados -->
+    <section class="container py-4 py-lg-5" aria-labelledby="tit-destacados">
+      <h2 id="tit-destacados" class="h2 mb-4">Cafés destacados de origen</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="product-card">
+            <img class="product-card-img" src="assets/cafe-tunki-pack.png" alt="Chanchamayo lavado 250 g" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <span class="badge badge-origin align-self-start mb-2">Lavado</span>
+              <h3 class="h5">Chanchamayo 250 g</h3>
+              <p class="small text-muted-tunki">Notas de chocolate, panela y naranja. Ideal para prensa, filtro o espresso.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-2 border-top">
+                <span class="price-tag">S/ 36</span>
+                <a class="link-tunki" href="catalogo.html?categoria=Caf%C3%A9s%20de%20origen">Ver detalle</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="product-card">
+            <img class="product-card-img" src="assets/filtro-v60.png" alt="Preparación V60 de Villa Rica honey" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <span class="badge badge-origin align-self-start mb-2">Honey</span>
+              <h3 class="h5">Villa Rica 250 g</h3>
+              <p class="small text-muted-tunki">Miel de abeja, durazno y almendra. Dulzor limpio en molienda media.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-2 border-top">
+                <span class="price-tag">S/ 39</span>
+                <a class="link-tunki" href="catalogo.html?categoria=Caf%C3%A9s%20de%20origen">Ver detalle</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="product-card">
+            <img class="product-card-img" src="assets/prensa-francesa.png" alt="Prensa francesa con Pichanaki natural" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <span class="badge badge-origin align-self-start mb-2">Natural</span>
+              <h3 class="h5">Pichanaki 250 g</h3>
+              <p class="small text-muted-tunki">Frutos rojos, cacao nibs y caramelo. Excelente cuerpo en prensa francesa.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center pt-2 border-top">
+                <span class="price-tag">S/ 38</span>
+                <a class="link-tunki" href="catalogo.html?categoria=Caf%C3%A9s%20de%20origen">Ver detalle</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Funcionalidad propia R17: Calculadora -->
+    <section class="calculator-section py-5 my-4" id="calculadora" aria-labelledby="tit-calculadora">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <h2 id="tit-calculadora" class="h1 mb-2">¿Cuánto café necesito?</h2>
+            <p class="mb-4 header-subtext">Calcula tus gramos y bolsas de 250 g al mes con una dosis estándar de 12 g por taza y recibe la molienda ideal.</p>
+
+            <form id="coffee-calculator" class="calculator-panel p-4" novalidate>
+              <div class="mb-3">
+                <label class="form-label fw-semibold" for="people">1. ¿Cuántas personas toman café?</label>
+                <div class="input-group">
+                  <button class="btn btn-outline-light" type="button" data-step-target="people" data-delta="-1" aria-label="Restar una persona">−</button>
+                  <input id="people" name="people" type="number" class="form-control text-center fw-semibold" min="1" step="1" value="2" inputmode="numeric" aria-describedby="people-error" required>
+                  <button class="btn btn-outline-light" type="button" data-step-target="people" data-delta="1" aria-label="Sumar una persona">+</button>
+                </div>
+                <div class="calc-field-error" id="people-error" aria-live="polite"></div>
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label fw-semibold" for="cups">2. ¿Cuántas tazas por persona al día?</label>
+                <div class="input-group">
+                  <button class="btn btn-outline-light" type="button" data-step-target="cups" data-delta="-1" aria-label="Restar una taza">−</button>
+                  <input id="cups" name="cups" type="number" class="form-control text-center fw-semibold" min="1" step="1" value="2" inputmode="numeric" aria-describedby="cups-error" required>
+                  <button class="btn btn-outline-light" type="button" data-step-target="cups" data-delta="1" aria-label="Sumar una taza">+</button>
+                </div>
+                <div class="calc-field-error" id="cups-error" aria-live="polite"></div>
+              </div>
+
+              <fieldset class="mb-3">
+                <legend class="form-label fw-semibold fs-6 mb-2">3. Método de preparación</legend>
+                <div class="row g-2">
+                  <div class="col-4 method-choice">
+                    <input type="radio" name="method" id="m-prensa" value="prensa">
+                    <label class="method-choice-label text-center" for="m-prensa">
+                      <strong class="d-block small">Prensa</strong>
+                      <span class="grind-sub">Gruesa</span>
+                    </label>
+                  </div>
+                  <div class="col-4 method-choice">
+                    <input type="radio" name="method" id="m-filtro" value="filtro" checked>
+                    <label class="method-choice-label text-center" for="m-filtro">
+                      <strong class="d-block small">Filtro</strong>
+                      <span class="grind-sub">Media</span>
+                    </label>
+                  </div>
+                  <div class="col-4 method-choice">
+                    <input type="radio" name="method" id="m-espresso" value="espresso">
+                    <label class="method-choice-label text-center" for="m-espresso">
+                      <strong class="d-block small">Espresso</strong>
+                      <span class="grind-sub">Fina</span>
+                    </label>
+                  </div>
+                </div>
+              </fieldset>
+
+              <p class="small mb-0 calc-note">Fórmula: personas × tazas/día × 12 g × 30 días, redondeado hacia arriba a bolsas de 250 g.</p>
+            </form>
+          </div>
+
+          <div class="col-lg-6 d-flex">
+            <aside class="calculator-result p-4 p-md-5 w-100 d-flex flex-column justify-content-center" aria-live="polite" aria-atomic="true">
+              <div id="calc-error-banner" class="alert alert-danger d-none mb-3" role="alert"></div>
+              <div id="calc-result-content">
+                <p class="small text-uppercase fw-bold text-muted-tunki mb-2">Tu plan mensual estimado</p>
+                <div class="d-flex align-items-center gap-3 mb-2">
+                  <span class="calc-big-number" id="bags">6</span>
+                  <span class="fs-5 fw-semibold">bolsas de <strong>250 g</strong><br>al mes</span>
+                </div>
+                <div class="progress progress-tunki mb-2" role="progressbar" aria-label="Aprovechamiento de bolsas recomendadas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="96" id="progress-fill-wrapper">
+                  <div class="progress-bar" id="progress-fill" style="width: 96%;"></div>
+                </div>
+                <p class="small text-muted-tunki mb-3" id="margin-note">Equivale a 1,500 g comprados (60 g de margen).</p>
+                <div class="d-flex justify-content-between py-2 border-top">
+                  <span>Consumo mensual</span>
+                  <strong id="monthly-grams">1,440 g</strong>
+                </div>
+                <div class="d-flex justify-content-between py-2 border-top border-bottom mb-3">
+                  <span>Consumo diario</span>
+                  <strong id="daily-grams">48 g</strong>
+                </div>
+                <div class="soft-panel p-3 mb-3">
+                  <p class="small fw-bold text-uppercase mb-1 text-green-tunki">Molienda recomendada</p>
+                  <p class="h5 mb-1" id="grind-name">Molienda media</p>
+                  <p class="small text-muted-tunki mb-0" id="grind-description">Textura similar a la sal de mesa para una taza limpia y aromática.</p>
+                </div>
+                <a class="btn btn-tunki-green w-100" href="catalogo.html?categoria=Suscripciones">Ver planes de suscripción</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Llamada a suscribirse -->
+    <section class="container py-5">
+      <div class="soft-panel p-4 p-md-5 text-center">
+        <h2 class="h2 mb-2">Nunca te quedes sin café recién tostado</h2>
+        <p class="text-muted-tunki mx-auto mb-4" style="max-width: 560px;">Elige entrega mensual (S/ 34), quincenal (S/ 62) o plan oficina de 1 kg (S/ 110). Cambia tu molienda o pausa cuando lo necesites.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a class="btn btn-tunki btn-lg px-4" href="catalogo.html?categoria=Suscripciones">Suscribirme ahora</a>
+          <a class="btn btn-tunki-outline btn-lg px-4" href="contacto.html">Pedidos para cafeterías</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-4 mt-5">
+    <div class="container">
+      <div class="row g-3 align-items-center">
+        <div class="col-md-5">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <img src="assets/logo-light.svg" alt="" width="34" height="34">
+            <strong class="font-display fs-5">Café Tunki</strong>
+          </div>
+          <p class="small mb-0">Tienda y tostaduría en Miraflores, Lima · Fincas en Chanchamayo, Villa Rica y Pichanaki.</p>
+        </div>
+        <div class="col-md-4 small">
+          <a class="me-3" href="nosotros.html">Nosotros</a>
+          <a class="me-3" href="catalogo.html">Cafés</a>
+          <a class="me-3" href="galeria.html">Galería</a>
+          <a class="me-3" href="faq.html">FAQ</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="col-md-3 text-md-end small">
+          <div>Proyecto académico</div>
+          <strong>Autor: David Corzo Landin</strong>
+        </div>
+      </div>
+      <div class="border-top border-light border-opacity-25 mt-3 pt-3 d-flex flex-wrap justify-content-between gap-2 small">
+        <span>© 2026 Café Tunki · Empresa ficticia con fines educativos</span>
+        <a href="#contenido-principal">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

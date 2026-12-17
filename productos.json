@@ -1,0 +1,230 @@
+[
+  {
+    "id": "orig-chanchamayo",
+    "nombre": "Chanchamayo lavado 250 g",
+    "categoria": "Cafés de origen",
+    "precio": 36,
+    "unidad": "bolsa 250 g",
+    "precioKgRef": 144,
+    "moliendas": [
+      "En grano",
+      "Gruesa",
+      "Media",
+      "Fina"
+    ],
+    "origen": "Chanchamayo, Junín (1,450 m s. n. m.)",
+    "notas": "Chocolate con leche, panela y naranja",
+    "descripcion": "Perfil balanceado y dulce, ideal para el día a día en filtro, prensa o espresso.",
+    "imagen": "assets/cafe-tunki-pack.png",
+    "alt": "Empaque de Café Tunki Chanchamayo lavado 250 g",
+    "destacado": true
+  },
+  {
+    "id": "orig-villarica",
+    "nombre": "Villa Rica honey 250 g",
+    "categoria": "Cafés de origen",
+    "precio": 39,
+    "unidad": "bolsa 250 g",
+    "precioKgRef": 156,
+    "moliendas": [
+      "En grano",
+      "Gruesa",
+      "Media",
+      "Fina"
+    ],
+    "origen": "Villa Rica, Pasco (1,600 m s. n. m.)",
+    "notas": "Miel de abeja, durazno y almendra",
+    "descripcion": "Proceso honey con dulzor prolongado y acidez brillante, recomendado para métodos filtrados.",
+    "imagen": "assets/filtro-v60.png",
+    "alt": "Café Villa Rica honey preparado en método de filtro V60",
+    "destacado": true
+  },
+  {
+    "id": "orig-pichanaki",
+    "nombre": "Pichanaki natural 250 g",
+    "categoria": "Cafés de origen",
+    "precio": 38,
+    "unidad": "bolsa 250 g",
+    "precioKgRef": 152,
+    "moliendas": [
+      "En grano",
+      "Gruesa",
+      "Media",
+      "Fina"
+    ],
+    "origen": "Pichanaki, Junín (1,500 m s. n. m.)",
+    "notas": "Frutos rojos, cacao nibs y caramelo",
+    "descripcion": "Secado natural al sol para un cuerpo sedoso y aroma intenso.",
+    "imagen": "assets/prensa-francesa.png",
+    "alt": "Café Pichanaki natural servido en prensa francesa",
+    "destacado": true
+  },
+  {
+    "id": "blend-desayuno",
+    "nombre": "Blend Desayuno 250 g",
+    "categoria": "Blends de la casa",
+    "precio": 29,
+    "unidad": "bolsa 250 g",
+    "precioKgRef": 116,
+    "moliendas": [
+      "En grano",
+      "Gruesa",
+      "Media"
+    ],
+    "origen": "Chanchamayo y Villa Rica",
+    "notas": "Nuez tostada, caramelo suave y cacao",
+    "descripcion": "Mezcla amable de tueste medio, perfecta para cafetera de goteo y prensa francesa.",
+    "imagen": "assets/coffee-pack.svg",
+    "alt": "Ilustración de bolsa de Blend Desayuno Café Tunki",
+    "destacado": false
+  },
+  {
+    "id": "blend-espresso",
+    "nombre": "Blend Espresso 250 g",
+    "categoria": "Blends de la casa",
+    "precio": 32,
+    "unidad": "bolsa 250 g",
+    "precioKgRef": 128,
+    "moliendas": [
+      "En grano",
+      "Fina"
+    ],
+    "origen": "Chanchamayo y Pichanaki",
+    "notas": "Chocolate oscuro, avellana y melaza",
+    "descripcion": "Crema densa y cuerpo alto pensado para espresso, moka italiana y bebidas con leche.",
+    "imagen": "assets/espresso-cup-4k.png",
+    "alt": "Taza de espresso con crema dorada preparado con Blend Espresso",
+    "destacado": false
+  },
+  {
+    "id": "blend-descafeinado",
+    "nombre": "Descafeinado 250 g",
+    "categoria": "Blends de la casa",
+    "precio": 35,
+    "unidad": "bolsa 250 g",
+    "precioKgRef": 140,
+    "moliendas": [
+      "En grano",
+      "Gruesa",
+      "Media",
+      "Fina"
+    ],
+    "origen": "Selva central, Perú",
+    "notas": "Chocolate suave, caramelo y vainilla",
+    "descripcion": "Todo el sabor del café peruano de especialidad sin cafeína, ideal para la tarde.",
+    "imagen": "assets/cafe-tunki-pack.png",
+    "alt": "Bolsa de Café Tunki descafeinado 250 g",
+    "destacado": false
+  },
+  {
+    "id": "acc-prensa",
+    "nombre": "Prensa francesa 600 ml",
+    "categoria": "Accesorios",
+    "precio": 85,
+    "unidad": "unidad",
+    "precioKgRef": null,
+    "moliendas": [
+      "No aplica"
+    ],
+    "origen": "Accesorio de extracción",
+    "notas": "Vidrio borosilicato y émbolo de acero",
+    "descripcion": "Prepara hasta 4 tazas con cuerpo redondo y aceites naturales. Usa molienda gruesa.",
+    "imagen": "assets/prensa-francesa.png",
+    "alt": "Prensa francesa de vidrio de 600 ml con café preparado",
+    "destacado": false
+  },
+  {
+    "id": "acc-molinillo",
+    "nombre": "Molinillo manual",
+    "categoria": "Accesorios",
+    "precio": 120,
+    "unidad": "unidad",
+    "precioKgRef": null,
+    "moliendas": [
+      "No aplica"
+    ],
+    "origen": "Accesorio de molienda",
+    "notas": "Muelas cónicas de acero inoxidable",
+    "descripcion": "Regula la molienda desde gruesa para prensa hasta fina para espresso y muele fresco cada mañana.",
+    "imagen": "assets/coffee-pack.svg",
+    "alt": "Accesorio de molienda fresca para café en grano",
+    "destacado": false
+  },
+  {
+    "id": "acc-filtros-v60",
+    "nombre": "Filtros V60 (100 u.)",
+    "categoria": "Accesorios",
+    "precio": 22,
+    "unidad": "paquete x 100",
+    "precioKgRef": null,
+    "moliendas": [
+      "No aplica"
+    ],
+    "origen": "Accesorio de filtrado",
+    "notas": "Papel sin blanquear tamaño 02",
+    "descripcion": "Extracción limpia y aromática para resaltar las notas florales y frutales de origen.",
+    "imagen": "assets/filtro-v60.png",
+    "alt": "Método V60 usando filtro de papel sobre balanza digital",
+    "destacado": false
+  },
+  {
+    "id": "sub-mensual",
+    "nombre": "Plan mensual (1 bolsa)",
+    "categoria": "Suscripciones",
+    "precio": 34,
+    "unidad": "al mes",
+    "precioKgRef": 136,
+    "moliendas": [
+      "En grano",
+      "Gruesa",
+      "Media",
+      "Fina"
+    ],
+    "origen": "Rotación de temporada",
+    "notas": "250 g tostados la misma semana",
+    "descripcion": "Recibe una bolsa mensual en la molienda que elijas. Pausa o cambia tu plan cuando quieras.",
+    "imagen": "assets/cafe-tunki-pack.png",
+    "alt": "Bolsa de café incluida en el Plan mensual de suscripción",
+    "destacado": false
+  },
+  {
+    "id": "sub-quincenal",
+    "nombre": "Plan quincenal (2 bolsas)",
+    "categoria": "Suscripciones",
+    "precio": 62,
+    "unidad": "al mes",
+    "precioKgRef": 124,
+    "moliendas": [
+      "En grano",
+      "Gruesa",
+      "Media",
+      "Fina"
+    ],
+    "origen": "Rotación de temporada",
+    "notas": "500 g al mes en 2 entregas frescas",
+    "descripcion": "Ideal para hogares cafeteros que prefieren granos recién tostados cada 15 días.",
+    "imagen": "assets/cafe-tunki-pack.png",
+    "alt": "Suscripción quincenal de dos bolsas de Café Tunki",
+    "destacado": false
+  },
+  {
+    "id": "sub-oficina",
+    "nombre": "Plan oficina (1 kg)",
+    "categoria": "Suscripciones",
+    "precio": 110,
+    "unidad": "al mes",
+    "precioKgRef": 110,
+    "moliendas": [
+      "En grano",
+      "Gruesa",
+      "Media",
+      "Fina"
+    ],
+    "origen": "Blend o café de origen",
+    "notas": "1,000 g mensuales con factura disponible",
+    "descripcion": "Pensado para equipos y cafeterías pequeñas con tarifa preferencial por kilo.",
+    "imagen": "assets/coffee-pack.svg",
+    "alt": "Plan de suscripción de 1 kg para oficinas y cafeterías",
+    "destacado": false
+  }
+]
